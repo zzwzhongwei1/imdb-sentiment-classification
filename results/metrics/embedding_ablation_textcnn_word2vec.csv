@@ -1,0 +1,4 @@
+variant,representation,mode,accuracy,macro_f1,weighted_f1,roc_auc,n_test,embed_dim,freeze_embeddings,best_epoch,embedding_tag
+textcnn_random,random,from_scratch,0.86752,0.86737,0.86737,0.94402,25000,128,False,,
+textcnn_word2vec_frozen,word2vec,frozen,0.8936,0.89354,0.89354,0.96252,25000,128,True,6.0,word2vec
+textcnn_word2vec_finetuned,word2vec,finetuned,0.88512,0.8851,0.8851,0.95568,25000,128,False,3.0,word2vec

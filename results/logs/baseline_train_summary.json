@@ -1,0 +1,49 @@
+{
+  "model": "baseline",
+  "model_type": "TfidfVectorizer + LogisticRegression",
+  "C": 10.0,
+  "max_iter": 1000,
+  "solver": "lbfgs",
+  "seed": 42,
+  "selected_by": "val_macro_f1",
+  "C_candidates": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "best_val_metrics": {
+    "accuracy": 0.8994,
+    "macro_f1": 0.8993966157021522,
+    "roc_auc": 0.9638052800000001
+  },
+  "model_path": "D:\\课程设计\\results\\models\\baseline_lr.joblib",
+  "tfidf_vectorizer_path": "D:\\课程设计\\data\\processed\\tfidf_vectorizer.joblib",
+  "note": "测试集未参与训练与调参，仅用于 evaluate.py 最终评估",
+  "tuning_records": [
+    {
+      "C": 0.1,
+      "train_accuracy": 0.89255,
+      "val_accuracy": 0.862,
+      "val_macro_f1": 0.861891723110919,
+      "val_roc_auc": 0.9374511999999999,
+      "fit_time_sec": 0.21
+    },
+    {
+      "C": 1.0,
+      "train_accuracy": 0.947,
+      "val_accuracy": 0.8892,
+      "val_macro_f1": 0.8891806908435727,
+      "val_roc_auc": 0.95868176,
+      "fit_time_sec": 0.21
+    },
+    {
+      "C": 10.0,
+      "train_accuracy": 0.99625,
+      "val_accuracy": 0.8994,
+      "val_macro_f1": 0.8993966157021522,
+      "val_roc_auc": 0.9638052800000001,
+      "fit_time_sec": 0.14
+    }
+  ],
+  "log_csv": "D:\\课程设计\\results\\logs\\baseline_train_log.csv"
+}

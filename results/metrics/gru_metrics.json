@@ -1,0 +1,51 @@
+{
+  "model": "gru",
+  "split": "test",
+  "n_samples": 25000,
+  "threshold": 0.5,
+  "accuracy": 0.84856,
+  "macro_f1": 0.84821,
+  "weighted_f1": 0.84821,
+  "roc_auc": 0.92983,
+  "confusion_matrix": [
+    [
+      11207,
+      1293
+    ],
+    [
+      2493,
+      10007
+    ]
+  ],
+  "confusion_matrix_order": [
+    "negative",
+    "positive"
+  ],
+  "classification_report": {
+    "negative": {
+      "precision": 0.818029197080292,
+      "recall": 0.89656,
+      "f1-score": 0.8554961832061069,
+      "support": 12500.0
+    },
+    "positive": {
+      "precision": 0.8855752212389381,
+      "recall": 0.80056,
+      "f1-score": 0.8409243697478992,
+      "support": 12500.0
+    },
+    "accuracy": 0.84856,
+    "macro avg": {
+      "precision": 0.851802209159615,
+      "recall": 0.84856,
+      "f1-score": 0.848210276477003,
+      "support": 25000.0
+    },
+    "weighted avg": {
+      "precision": 0.851802209159615,
+      "recall": 0.84856,
+      "f1-score": 0.8482102764770031,
+      "support": 25000.0
+    }
+  }
+}

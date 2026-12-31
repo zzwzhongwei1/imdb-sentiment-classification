@@ -1,0 +1,23 @@
+# 虚拟环境
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 原始数据与预处理缓存（体积较大，可由脚本重新生成）
+data/raw/
+data/processed/
+
+# 模型权重文件（可由训练脚本重新生成）
+results/models/*.pt
+results/models/*.joblib
+
+# 控制台临时日志
+results/logs/*_console.log
+# Word/WPS 打开文档时的临时锁文件
+~$*
+
+# 报告与展示材料单独提交，不随代码仓库提交
+课程设计报告*.docx
+report.pdf
+*.pptx

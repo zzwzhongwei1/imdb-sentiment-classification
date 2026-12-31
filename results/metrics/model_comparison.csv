@@ -1,0 +1,5 @@
+model,accuracy,macro_f1,weighted_f1,roc_auc,n_test,test_set
+baseline,0.89528,0.89528,0.89528,0.9619,25000,"IMDB official test (25,000)"
+textcnn,0.86752,0.86737,0.86737,0.94402,25000,"IMDB official test (25,000)"
+bilstm,0.85724,0.8572,0.8572,0.93345,25000,"IMDB official test (25,000)"
+gru,0.84856,0.84821,0.84821,0.92983,25000,"IMDB official test (25,000)"

@@ -1,0 +1,90 @@
+{
+  "dataset": "IMDB Movie Reviews (aclImdb_v1)",
+  "task": "二分类情感分析 (0=negative, 1=positive)",
+  "seed": 42,
+  "splits": {
+    "train": {
+      "total": 20000,
+      "negative": 10000,
+      "positive": 10000
+    },
+    "val": {
+      "total": 5000,
+      "negative": 2500,
+      "positive": 2500
+    },
+    "test": {
+      "total": 25000,
+      "negative": 12500,
+      "positive": 12500
+    }
+  },
+  "preprocess": {
+    "html_tag_removal": true,
+    "lowercase": true,
+    "remove_punctuation_special_chars": true,
+    "tokenizer": "NLTK word_tokenize",
+    "remove_stopwords": true,
+    "keep_negations": true,
+    "stemming": "SnowballStemmer(english)",
+    "min_freq": 2,
+    "max_vocab_size": 30000,
+    "max_len": 256
+  },
+  "tfidf": {
+    "max_features": 50000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "sublinear_tf": true,
+    "vocabulary_size": 50000,
+    "train_shape": [
+      20000,
+      50000
+    ],
+    "val_shape": [
+      5000,
+      50000
+    ],
+    "test_shape": [
+      25000,
+      50000
+    ]
+  },
+  "sequences": {
+    "vocab_size": 28740,
+    "max_len": 256,
+    "train_vocab_coverage": 0.9931,
+    "train_shape": [
+      20000,
+      256
+    ],
+    "val_shape": [
+      5000,
+      256
+    ],
+    "test_shape": [
+      25000,
+      256
+    ]
+  },
+  "samples": [
+    {
+      "raw": "Many reviews I've read reveals that most people tend to like Part One better than Part Two. I feel exactly the opposite. Part One played around a bit much with trying to find different ways of showing Che Guevara's personality through different types of film stock, different locations, and cutting b",
+      "clean": "mani review i'v read reveal peopl tend like part one better part two feel exact opposit part one play around bit much tri find differ way show che guevara person differ type film stock differ locat cut back forth interview cuban revolut part structur fine somewhat distract part two che enter bolivia along chang geograph locat rule structur chang gone spacial jump switch stock documentari realism treatis instead liter trap che desatur depopul landscap peopl exist burden far live anyth surviv option posit it dark turn che life real reason peopl prefer part one part two chang geograph locat also signifi least che part one che part two fact second two act three act structur begun motorcycl diari motorcycl diari che come age appropri come ideal argentina che part one militari leadership cuba che part two downfal bolivia movi not complet illustr life we'r miss experi guatamala import opinion post cuban revolut execut creat detail explor controversi aspect charact natur worldwid symbol symbol ideal need arm resist oppress revolutionari fail post world war ii third world countri hinder activ um cia meddl yet project screen case not long scene dialog speech much intim suffer portray che end thread life rule chang case it hard tell chanc success number time camera show peopl liter trap rock hard place desatur shaki long take involv audienc narrat peopl imprison hostil landscap existenti hell revolutionari belief ultim end take second tier desper hunt peopl starv death it not easi movi watch it effect polarisdib",
+      "label": 1
+    },
+    {
+      "raw": "The effect achieved in this story about a psychiatrist who becomes involved with con artists is so mannered that I have to assume that that was the desired intent. The sets are artificial and at no time did I not feel that I was watching a movie. It seemed like the actors were just reading their lin",
+      "clean": "effect achiev stori psychiatrist becom involv con artist manner assum desir intent set artifici no time not feel watch movi seem like actor read line rather respond one anoth film element earli film noir except color approach exagger almost conclud parodi genr given present no appeal least expect engag stori usual pretti slow uptak come stori plot twist could see come within first fifteen minut time gee forgot 80 000 moment thought thing truli ridicul psychiatrist state experi gambl addict behav stupid beyond belief stage behav like normal intellig person whole stori would fallen apart wooden product left cold",
+      "label": 0
+    },
+    {
+      "raw": "I really enjoyed the performances of the main cast. Emma Lung is courageous and interesting. The director has developed performances where the characters are not one dimensional. A complex story with the changing between eras. Also appreciated the underlying story of the unions losing power and the ",
+      "clean": "realli enjoy perform main cast emma lung courag interest director develop perform charact not one dimension complex stori chang era also appreci under stori union lose power effect larg employ close small town not agre comment older man attract mani relationship older men younger women without male good look depth charact appeal not shallow film good look cinematographi also good",
+      "label": 1
+    }
+  ]
+}

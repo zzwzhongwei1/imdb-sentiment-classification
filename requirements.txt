@@ -1,0 +1,16 @@
+# ===== 本课程设计项目依赖（Python 3.13 虚拟环境已验证）=====
+# PyTorch 建议单独安装 CPU 版（体积小、无需 CUDA）：
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.6.0
+scikit-learn==1.10.0
+nltk==3.10.4
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn==0.13.2
+PyYAML==6.0.5
+tqdm==4.70.2
+
+# 选做：自训练 Word2Vec 词向量（GloVe 文件读取不需要额外依赖）
+gensim==4.4.0

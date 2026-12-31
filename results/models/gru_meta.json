@@ -1,0 +1,36 @@
+{
+  "model": "gru",
+  "vocab_size": 28740,
+  "max_len": 256,
+  "num_parameters": 3778050,
+  "model_config": {
+    "embed_dim": 128,
+    "hidden_dim": 128,
+    "num_layers": 1,
+    "dropout": 0.5,
+    "bidirectional": false
+  },
+  "training_config": {
+    "batch_size": 64,
+    "epochs": 8,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "optimizer": "adamw",
+    "scheduler": "reduce_on_plateau",
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 1,
+    "early_stopping_patience": 3,
+    "grad_clip": 1.0
+  },
+  "seed": 42,
+  "device": "cpu",
+  "best_epoch": 3,
+  "best_val_loss": 0.3409188887119293,
+  "best_val_acc": 0.8638,
+  "best_val_macro_f1": 0.86376,
+  "best_val_roc_auc": 0.9367,
+  "epochs_run": 6,
+  "duration_sec": 310.25,
+  "checkpoint_path": "D:\\课程设计\\results\\models\\gru_best.pt",
+  "note": "测试集未参与训练与调参，仅用于 evaluate.py 最终评估"
+}

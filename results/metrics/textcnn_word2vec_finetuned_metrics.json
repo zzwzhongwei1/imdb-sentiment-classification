@@ -1,0 +1,56 @@
+{
+  "model": "textcnn_word2vec_finetuned",
+  "architecture": "textcnn",
+  "representation": "word2vec",
+  "mode": "finetuned",
+  "freeze_embeddings": false,
+  "embed_dim": 128,
+  "split": "test",
+  "n_samples": 25000,
+  "threshold": 0.5,
+  "accuracy": 0.88512,
+  "macro_f1": 0.8851,
+  "weighted_f1": 0.8851,
+  "roc_auc": 0.95568,
+  "confusion_matrix": [
+    [
+      11211,
+      1289
+    ],
+    [
+      1583,
+      10917
+    ]
+  ],
+  "confusion_matrix_order": [
+    "negative",
+    "positive"
+  ],
+  "classification_report": {
+    "negative": {
+      "precision": 0.876270126621854,
+      "recall": 0.89688,
+      "f1-score": 0.8864552858385388,
+      "support": 12500.0
+    },
+    "positive": {
+      "precision": 0.894396198590857,
+      "recall": 0.87336,
+      "f1-score": 0.8837529345098357,
+      "support": 12500.0
+    },
+    "accuracy": 0.88512,
+    "macro avg": {
+      "precision": 0.8853331626063554,
+      "recall": 0.88512,
+      "f1-score": 0.8851041101741872,
+      "support": 25000.0
+    },
+    "weighted avg": {
+      "precision": 0.8853331626063554,
+      "recall": 0.88512,
+      "f1-score": 0.8851041101741872,
+      "support": 25000.0
+    }
+  }
+}
